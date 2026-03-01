@@ -1,0 +1,28 @@
+
+package introduction;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+
+public class Locatorspractice extends BaseTest {
+	
+    public void testLogin() {
+        setUp();                 // initializes driver in BaseTest
+        System.out.println(driver.getTitle());
+       // now accessible	
+        tearDown();}
+public static void main(String[] args){
+	setUp();
+	
+	String title=driver.getTitle();
+	System.out.println(title);
+	
+	WebElement loginsignup=driver.findElement(By.xpath("//*[@id=\"header\"]/div/div/div/div[2]/div/ul/li[4]/a"));
+	loginsignup.click();
+} 
+}
+    	
+
+    
+    	
+

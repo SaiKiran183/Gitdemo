@@ -1,0 +1,38 @@
+package introduction;
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class SelectDropdowns {//applicable only when element has select tag
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ChromeDriver driver=new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		driver.get("https://testautomationpractice.blogspot.com/");
+		WebElement Dropdown=driver.findElement(By.id("country"));
+		Select select=new Select(Dropdown);
+		select.selectByContainsVisibleText("Canada");
+		try {
+			Thread.sleep(10);
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		WebElement Dropdown1=driver.findElement(By.id("colors"));
+		Select select1=new Select(Dropdown);
+		select1.selectByIndex(7);
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+
+}

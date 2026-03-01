@@ -1,0 +1,24 @@
+package introduction;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class VisibilityMethods {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ChromeDriver driver=new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		driver.get("https://testautomationpractice.blogspot.com/");
+		WebElement Element=driver.findElement(By.id("male"));
+		Element.click();
+		boolean result=Element.isSelected();
+		if (result=true);
+		System.out.println(result);
+
+	}
+
+}

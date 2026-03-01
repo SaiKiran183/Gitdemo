@@ -1,0 +1,13 @@
+package javaBrushup;
+
+public class Practicejava {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+  int n=5;
+  int m=5;
+  int c= n+ m;
+  System.out.println(c);
+	}
+
+}

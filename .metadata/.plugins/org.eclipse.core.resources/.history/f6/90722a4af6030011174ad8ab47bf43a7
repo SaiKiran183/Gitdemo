@@ -1,0 +1,16 @@
+package AutomationTesting.Tests;
+
+import org.openqa.selenium.By;
+
+import AutomationTesting.Base.BaseTest;
+
+class LoginTest extends BaseTest{
+	public void loginPage() {
+        setUp();                 // initializes driver in BaseTest
+        System.out.println(driver.getTitle());
+       // now accessible	
+        tearDown();}
+public static void main(String[] args){
+	setUp();
+	
+}}

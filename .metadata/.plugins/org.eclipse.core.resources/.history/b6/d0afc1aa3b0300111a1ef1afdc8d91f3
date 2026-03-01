@@ -1,0 +1,19 @@
+
+package introduction;
+
+public class Locatorspractice extends BaseTest {
+
+    public void testLogin() {
+        setUp();                 // initializes driver in BaseTest
+        System.out.println(driver.getTitle());
+       // now accessible
+
+        tearDown();}
+
+     
+    	public static void main(String[] args) {
+
+    	}
+    	
+    }
+

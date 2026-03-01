@@ -1,0 +1,105 @@
+package javaBrushup;
+
+public class Practicejava {
+
+	public static void main(String[] args) {
+		int x=5;
+		int y=6;
+		if (x>y) {
+			System.out.println(y);}
+		else 
+			System.out.println(x);}}		
+		// TODO Auto-generated method stub
+		//double  n=5.5;
+		//double  m=5.8;
+		//double c= n+ m;
+		//System.out.println(c+ " is my floating point value");
+		/*	int [] a=new int[5];
+		a[0]=5;
+		a[1]=7;
+		a[2]=8;
+		a[3]=10;
+		a[4]=12;
+		int [] b= {1,2,3,5,6,7};
+		
+		for (int i=0;i<5;i++);
+		int i;
+		System.out.println[(i)];
+		
+		/*final String a="text";
+		String b="texter";
+		String c=a+b;
+		System.out.println(c);
+		double  n=5.5d;
+		double  m=11.0d;
+		 n-=3.0;
+		System.out.println(n+ " is my floating point value");*/
+		/*String  a="hello";
+		String b="saikiran";
+		System.out.println(a);
+		System.out.println(b);*/
+
+		
+
+
+	
+		/*  // Create a Scanner object to read input from the user
+		  Scanner in = new Scanner(System.in);
+		  
+		  // Prompt the user to input a number
+		  System.out.println("Input the Number: ");
+		  
+		  // Read and store the input number
+		  int n = in.nextInt();
+		  
+		  // Use a loop to generate and print the multiplication table for the input number
+		  for (int i = 1; i <= 10; i++) {
+		     // Calculate and print the result of n multiplied by i
+		     System.out.println(n + "*" + i + " = " + (n * i));
+		  }
+		 }
+		}
+*/
+		/* float r= 7.5f;{
+		Double area= 3.14*r*r;
+		System.out.println(area);
+		}
+	}
+}*/
+		
+		/*float r= 7.5f;{
+	Double P= 3.14*r*2;
+	System.out.println(P);
+	}
+}
+}*/
+		/*int a=6;{
+		int b=6;
+		int c=6;
+		int d=(a+b+c)/3;
+		System.out.println(d);
+		}
+	}}*/
+		/* Scanner a= new Scanner(System.in);{
+	 int i=a.nextInt();*/
+	
+		/* for (int i=0;i<=10;i++) {
+	 System.out.println(i);
+	}
+	}
+	
+}*/
+		/* int [] a=new int[5];
+a[0]=5;
+a[1]=7;
+a[2]=8;
+a[3]=10;
+a[4]=12;
+int [] b= {1,2,3,5,6,7};{
+	System.out.println(b[0]);
+	System.out.println(a[3]);
+	
+}
+}
+}
+		*/

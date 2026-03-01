@@ -1,0 +1,17 @@
+package introduction;
+
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class Selintro {
+
+	public static void main(String[] args) {
+		// Browser invoking 
+		//System.setProperty("webdriver.chrome.driver","\\Users\\gusaikiran\\Documents\\webdriver\\chromedriver-win64");
+EdgeDriver driver=new EdgeDriver();
+driver.get("https://www.amazon.in/");
+System.out.println(driver.getTitle());
+System.out.println(driver.getCurrentUrl());
+driver.close();
+
+	}
+}

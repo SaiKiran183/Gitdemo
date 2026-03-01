@@ -1,0 +1,24 @@
+package introduction;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class seleniumlocators {
+
+	public static void main(String[] args) {
+		ChromeDriver driver=new ChromeDriver();
+		driver.get("'http://automationexercise.com'");
+		driver.findElement(By.className("fa fa-lock")).click();
+		driver.findElement(By.className("col-sm-4")).sendKeys("saikiran");
+		driver.findElement(By.name("name")).sendKeys("saikirangudipati30@gmail.com");
+		driver.findElement(By.linkText("")).click();
+		driver.findElement(By.name("hf"));
+		
+		
+		
+		
+		
+
+	}
+
+}

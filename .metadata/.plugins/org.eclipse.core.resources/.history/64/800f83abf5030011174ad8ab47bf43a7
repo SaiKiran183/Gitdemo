@@ -1,0 +1,5 @@
+package AutomationTesting.Tests;
+
+public class LoginTest {
+
+}

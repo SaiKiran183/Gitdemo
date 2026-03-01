@@ -1,0 +1,9 @@
+package testng;
+import org.junit.platform.commons.annotation.Testable;
+import org.testng.annotations.Test;
+
+public class TestngBasics {
+@Test
+public void function() {
+	System.out.println("Hello");
+}}

@@ -1,0 +1,26 @@
+package introduction;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Locatorspractice {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ChromeDriver driver=new ChromeDriver();
+		driver.get("https://automationexercise.com/test_cases");
+		driver.findElement(By.className("fa fa-lock")).click();
+		driver.findElement(By.name("name")).sendKeys("Saikiran");
+		driver.findElement(By.name("email")).sendKeys("saikirangudipati30@gmail.com");
+		driver.findElement(By.className("btn btn-default")).click();
+		driver.findElement(By.linkText("Title"));
+		driver.findElement(By.id("uniform-id_gender1")).click();
+		driver.findElement(By.id("password")).sendKeys("Saki@183");
+		driver.findElement(By.name("days")).isSelected();
+		
+	
+		
+
+	}
+
+}

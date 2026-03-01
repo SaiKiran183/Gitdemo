@@ -1,0 +1,27 @@
+
+package introduction;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+
+public class Locatorspractice extends BaseTest {
+	
+    public void testLogin() {
+        setUp();                 // initializes driver in BaseTest
+        System.out.println(driver.getTitle());
+       // now accessible
+        	
+        tearDown();}
+public static void main(String[] args) {
+	WebElement homepage=driver.findElement(By.className("fa fa-home"));
+	homepage.click();
+	System.out.println(homepage.isDisplayed());
+	WebElement loginsignup=driver.findElement(By.className("fa fa-lock"));
+	loginsignup.click();
+} 
+}
+    	
+
+    
+    	
+

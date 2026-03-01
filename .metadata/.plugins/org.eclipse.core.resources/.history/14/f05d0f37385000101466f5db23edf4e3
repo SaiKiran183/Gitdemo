@@ -1,0 +1,23 @@
+package introduction;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class seleniumlocators {
+
+	public static void main(String[] args) {
+		ChromeDriver driver=new ChromeDriver();
+		driver.get("https://courses.rahulshettyacademy.com/sign_in");
+		driver.findElement(By.className("uni-ml-4")).click();
+		driver.findElement(By.id("name")).sendKeys("saikiran");
+		driver.findElement(By.id("email")).sendKeys("peyallauraddu-5474@yopmail.com");
+		driver.findElement(By.linkText("I agree to receive promotional and instructional emails from Rahul Shetty Academy School")).click();
+		
+		
+		
+		
+		
+
+	}
+
+}

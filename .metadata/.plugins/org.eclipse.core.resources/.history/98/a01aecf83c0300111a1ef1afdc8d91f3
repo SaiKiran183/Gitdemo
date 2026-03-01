@@ -1,0 +1,17 @@
+
+package introduction;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class BaseTest {
+
+    protected static ChromeDriver driver;  // accessible in subclasses
+
+    protected void setUp() {
+        driver = new ChromeDriver();
+        driver.get("https://automationexercise.com/");
+    }
+
+    protected void tearDown() {
+        if (driver != null) driver.quit();
+    }
+}

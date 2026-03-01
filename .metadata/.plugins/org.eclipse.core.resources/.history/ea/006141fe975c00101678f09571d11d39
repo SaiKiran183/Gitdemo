@@ -1,0 +1,23 @@
+package introduction;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class seleniumlocators {
+
+	public static void main(String[] args) {
+		ChromeDriver driver=new ChromeDriver();
+		driver.get("https:amazon.com/");
+		driver.findElement(By.id("nav-link-accountList")).click();
+		driver.findElement(By.className("nav-a")).click();
+		driver.findElement(By.name("email")).sendKeys("saikirangudipati30@gmail.com");
+		driver.findElement(By.className("a-button-input")).click();
+		driver.close();
+		
+		
+	
+		
+
+	}
+
+}

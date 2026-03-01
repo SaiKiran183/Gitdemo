@@ -1,0 +1,19 @@
+package AutomationTesting.Base;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class BaseTest {
+
+    protected static ChromeDriver driver;  // accessible in subclasses
+
+    protected static void setUp() {
+        driver = new ChromeDriver();
+        driver.get("http://automationexercise.com");
+    }
+
+    protected void tearDown() {
+        if (driver != null) //makes sure that browser is initiated and not failed, if browser identification fails it throws null pointer exception
+        	driver.quit();
+    }
+}
+

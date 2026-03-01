@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.testng.eclipse.launchconfig">
+    <booleanAttribute key="org.eclipse.debug.core.ATTR_FORCE_SYSTEM_CONSOLE_ENCODING" value="false"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_ATTR_USE_ARGFILE" value="false"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_SHOW_CODEDETAILS_IN_EXCEPTION_MESSAGES" value="true"/>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_USE_CLASSPATH_ONLY_JAR" value="false"/>
+    <stringAttribute key="org.eclipse.jdt.launching.CLASSPATH_PROVIDER" value="org.eclipse.m2e.launchconfig.classpathProvider"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="org.testng.remote.RemoteTestNG"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="introduction"/>
+    <stringAttribute key="org.eclipse.jdt.launching.SOURCE_PATH_PROVIDER" value="org.eclipse.m2e.launchconfig.sourcepathProvider"/>
+    <mapAttribute key="org.testng.eclipse.ALL_CLASS_METHODS">
+        <mapEntry key="introduction.AlertsAndPopups" value=""/>
+        <mapEntry key="introduction.AutomationPracticeWebsite" value=""/>
+        <mapEntry key="introduction.Chromelogin" value=""/>
+        <mapEntry key="introduction.Economist" value=""/>
+        <mapEntry key="introduction.FrameSwicthing" value=""/>
+        <mapEntry key="introduction.IncorrectLogin" value=""/>
+        <mapEntry key="introduction.Locatorspractice" value=""/>
+        <mapEntry key="introduction.Login" value=""/>
+        <mapEntry key="introduction.Main" value=""/>
+        <mapEntry key="introduction.NavigationMethods" value=""/>
+        <mapEntry key="introduction.Person" value=""/>
+        <mapEntry key="introduction.SelectDropdowns" value=""/>
+        <mapEntry key="introduction.Selintro" value=""/>
+        <mapEntry key="introduction.VisibilityMethods" value=""/>
+        <mapEntry key="introduction.Waits" value=""/>
+        <mapEntry key="introduction.Youtube" value=""/>
+        <mapEntry key="introduction.seleniumlocators" value=""/>
+    </mapAttribute>
+    <listAttribute key="org.testng.eclipse.CLASS_TEST_LIST">
+        <listEntry value="introduction.VisibilityMethods"/>
+        <listEntry value="introduction.seleniumlocators"/>
+        <listEntry value="introduction.FrameSwicthing"/>
+        <listEntry value="introduction.Person"/>
+        <listEntry value="introduction.AutomationPracticeWebsite"/>
+        <listEntry value="introduction.NavigationMethods"/>
+        <listEntry value="introduction.SelectDropdowns"/>
+        <listEntry value="introduction.Waits"/>
+        <listEntry value="introduction.Main"/>
+        <listEntry value="introduction.IncorrectLogin"/>
+        <listEntry value="introduction.AlertsAndPopups"/>
+        <listEntry value="introduction.Locatorspractice"/>
+        <listEntry value="introduction.Login"/>
+        <listEntry value="introduction.Chromelogin"/>
+        <listEntry value="introduction.Economist"/>
+        <listEntry value="introduction.Selintro"/>
+        <listEntry value="introduction.Youtube"/>
+    </listAttribute>
+    <booleanAttribute key="org.testng.eclipse.DEBUG" value="false"/>
+    <listAttribute key="org.testng.eclipse.GROUP_LIST"/>
+    <listAttribute key="org.testng.eclipse.GROUP_LIST_CLASS"/>
+    <stringAttribute key="org.testng.eclipse.LOG_LEVEL" value="2"/>
+    <listAttribute key="org.testng.eclipse.METHOD_TEST_LIST"/>
+    <listAttribute key="org.testng.eclipse.PACKAGE_TEST_LIST"/>
+    <stringAttribute key="org.testng.eclipse.PRE_DEFINED_LISTENERS" value=""/>
+    <stringAttribute key="org.testng.eclipse.PROTOCOL" value="json"/>
+    <intAttribute key="org.testng.eclipse.TYPE" value="1"/>
+    <booleanAttribute key="org.testng.eclipse.VERBOSE" value="false"/>
+</launchConfiguration>

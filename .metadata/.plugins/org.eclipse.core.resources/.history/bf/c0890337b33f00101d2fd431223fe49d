@@ -1,0 +1,30 @@
+package javaBrushup;
+
+public class Practicejava {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		//double  n=5.5;
+		//double  m=5.8;
+		//double c= n+ m;
+		//System.out.println(c+ " is my floating point value");
+		/*int [] a=new int[5];
+		a[0]=5;
+		a[1]=7;
+		a[2]=8;
+		a[3]=10;
+		a[4]=12;
+		int [] b= {1,2,3,5,6,7};
+		System.out.println(a[1]);
+		System.out.println(b[0]);*/
+		/*final String a="text";
+		String b="texter";
+		String c=a+b;
+		System.out.println(c);*/
+		double  n=5.5d;
+		double  m=11.0d;
+		double g= m-n;
+		System.out.println(g+ " is my floating point value");
+	}
+
+}
